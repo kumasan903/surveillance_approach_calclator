@@ -1,0 +1,101 @@
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="robots" content="noindex">
+        <title>Descent Calculation v.1.0.1</title>
+    </head>
+    <body>
+        <form class="descent_calc">
+            <dl>
+                <dt>Runway Elevation(ft)：</dt>
+                <dd><input type="number" id="elev" value="0" class="box"></dd>
+                <dt>降下パス(°)：</dt>
+                <dd><input type="number" id="pas" value="3" class="box"></dd>
+                <p><input type="button" value="計算" onclick="clickBtn3()" class="calc-btn"></p>
+                <p>1nm：<span id="1nm"></span></p>
+                <p>2nm：<span id="2nm"></span></p>
+                <p>3nm：<span id="3nm"></span></p>
+                <p>4nm：<span id="4nm"></span></p>
+                <p>5nm：<span id="5nm"></span></p>
+                <p>6nm：<span id="6nm"></span></p>
+                <p>7nm：<span id="7nm"></span></p>
+                <p>8nm：<span id="8nm"></span></p>
+                <p>9nm：<span id="9nm"></span></p>
+                <p>10nm：<span id="10nm"></span></p>
+                <p>11nm：<span id="11nm"></span></p>
+                <p>12nm：<span id="12nm"></span></p>
+                <p>13nm：<span id="13nm"></span></p>
+                <p>14nm：<span id="14nm"></span></p>
+                <p>15nm：<span id="15nm"></span></p>
+                <p>16nm：<span id="16nm"></span></p>
+                <p>17nm：<span id="17nm"></span></p>
+                <p>18nm：<span id="18nm"></span></p>
+                <p>19nm：<span id="19nm"></span></p>
+                <p>20nm：<span id="20nm"></span></p>
+            </dl>
+        </form>
+
+        <script>
+            function clickBtn3() {
+                const elev = document.getElementById('elev') //滑走路標高
+                const pas = document.getElementById('pas') //降下パス
+                document.getElementById("1nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 1 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("2nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 2 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("3nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 3 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("4nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 4 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("5nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 5 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("6nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 6 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("7nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 7 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("8nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 8 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("9nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 9 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("10nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 10 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("11nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 11 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("12nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 12 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("13nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 13 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("14nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 14 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("15nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 15 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("16nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 16 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("17nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 17 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("18nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 18 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("19nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 19 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+                document.getElementById("20nm").textContent = Math.round(Math.tan(((Number(pas.value) * Math.PI) / 180)) * 20 * 6076.12 + Number(elev.value)) + " ft"; //結果を表示(高度差)
+            }
+        </script>
+
+        <style>
+            p {
+                margin: 5px;
+            }
+            .descent_calc {
+                background: #eaf4ff;
+                padding: 10px 30px;
+            }
+
+            form dl dt {
+                width: 200px;
+                height: 40px;
+                padding: 10px 0;
+                line-height: 40px;
+                float: left;
+            }
+
+            form dl dd {
+                padding: 10px 0;
+                margin: 0;
+            }
+
+            .box {
+                box-sizing: border-box;
+                width: 150px !important;
+                height: 40px !important;
+                margin: 0 !important;
+                padding: 0 10px !important;
+            }
+
+            .calc-btn:hover {
+                cursor: pointer;
+            }
+        </style>
+
+    </body>
+</html>
